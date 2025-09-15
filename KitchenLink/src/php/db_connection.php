@@ -1,7 +1,7 @@
 <?php
-$servername = "127.0.0.1";
+$servername = "127.0.0.1:33061";
 $username_db = "root";
-$password_db = "Avm050802Avm?"; // Tu contraseña
+$password_db = ""; // Tu contraseña
 $dbname = "KitchenLink";
 
 // Crea la conexión
